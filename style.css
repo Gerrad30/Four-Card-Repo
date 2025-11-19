@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 98%);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  justify-content: center;
+  align-items: center;
+}
+
+.website_body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 4.4rem 0 4.4rem 0 4.4rem;
+}
+
+.reliable_heading {
+  text-align: center;
+  color: hsl(245, 5%, 42%);
+  font-weight: 220;
+  font-size: 2em;
+}
+
+.powered_heading {
+  font-size: 1.9em;
+  text-align: center;
+  color: hsl(237, 12%, 33%);
+}
+
+.ai_text {
+  color: hsl(249, 3%, 54%);
+  text-align: center;
+  font-size: 0.9em;
+  width: 32%;
+  font-weight: 500;
+  align-self: center;
+  margin: 0.5rem 0 0 0;
+}
+
+.card_section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  width: 72%;
+  margin: 5rem 0 0 0;
+  gap: 1.2rem;
+}
+
+.supervisor,
+.team_builder,
+.karma,
+.calculator {
+  box-shadow: 0.1rem 0.1rem 1rem 0.1rem hsl(214, 35%, 91%);
+  padding: 1.8rem;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.supervisor {
+  border-top: 6px solid hsl(179, 57%, 56%);
+}
+
+.team_builder {
+  border-top: 6px solid hsl(359, 80%, 62%);
+}
+
+.karma {
+  border-top: 6px solid hsl(33, 99%, 64%);
+}
+
+.calculator {
+  border-top: 6px solid hsl(212, 76%, 64%);
+}
+
+.image {
+  align-self: last baseline;
+}
+
+.team_karma {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.supervisor_text,
+.team_builder_text,
+.karma_text,
+.calculator_text {
+  color: hsl(249, 3%, 54%);
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.supervisor_heading,
+.team_builder_heading,
+.karma_heading,
+.calculator_heading {
+  font-size: 1.2em;
+  color: hsl(237, 12%, 33%);
+}
+
+@media (min-width: 789px) and (max-width: 1020px) {
+    .card_section {
+        width: 90%;
+    }
+
+    .ai_text {width: 80%;}
+}
+
+@media (max-width: 788px) {
+  body {
+    padding: 4.4rem 1rem 4.4rem 1rem;
+  }
+
+  .card_section {
+    width: 100%;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .reliable_heading {
+    font-size: 1.3em;
+  }
+
+  .powered_heading {
+    font-size: 1.4em;
+  }
+
+  .ai_text {
+    width: 100%;
+  }
+}
